@@ -17,5 +17,5 @@
 | `*` | Multiply cell value by multiplication/division number. |
 | `` ` `` | Floor Divide cell value by multiplication/division number. |
 | `#` | Make the next cell this cell's value. If the cell is the 20th, then the 1st cell will have the value. |
-| (..._#) | A Loop. The `#` is a number which is how many times to repeat the loop, and `...` is the code. Ex: `(a=0_4)`. This would output `a` 4 times. |
+| `(..._#)` | A Loop. The `#` is a number which is how many times to repeat the loop, and `...` is the code. Ex: `(a=0_4)`. This would output `a` 4 times. |
 
